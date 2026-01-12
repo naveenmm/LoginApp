@@ -1,5 +1,6 @@
 package com.nav.loginapp
 
+import com.nav.loginapp.models.NetworkState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
@@ -7,7 +8,7 @@ import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
 
-class NetworkInfo {
+object NetworkUtils {
 
     fun getIpDetails() = flow {
         emit(NetworkState.Loading)
@@ -38,10 +39,4 @@ class NetworkInfo {
             connection.disconnect()
         }
     }
-}
-
-sealed class NetworkState {
-    data object Loading : NetworkState()
-    data class Success(val publicIp: String, val geoData: JSONObject) : NetworkState()
-    data class Error(val message: String) : NetworkState()
 }

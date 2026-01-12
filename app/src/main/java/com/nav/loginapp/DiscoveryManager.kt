@@ -34,4 +34,12 @@ class DiscoveryManager(context: Context, private val onDeviceFound: (Device) -> 
     fun start() {
         nsdManager.discoverServices(SERVICE_TYPE, NsdManager.PROTOCOL_DNS_SD, discoveryListener)
     }
+
+    fun stop() {
+        try {
+            nsdManager.stopServiceDiscovery(discoveryListener)
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
 }

@@ -40,7 +40,6 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
-//    implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.activity)
     implementation(libs.googleid)
@@ -51,5 +50,4 @@ dependencies {
     implementation("androidx.credentials:credentials:1.6.0-rc01")
     implementation("androidx.credentials:credentials-play-services-auth:1.6.0-rc01")
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
-//    implementation("com.google.android.libraries.identity.googleid:googleid-auth:1.1.0")
 }

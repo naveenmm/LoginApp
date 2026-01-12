@@ -1,4 +1,4 @@
-package com.nav.loginapp
+package com.nav.loginapp.ui
 
 import android.content.Context
 import android.content.Intent
@@ -21,6 +21,8 @@ import androidx.credentials.exceptions.GetCredentialException
 import androidx.lifecycle.lifecycleScope
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
+import com.nav.loginapp.R
+import com.nav.loginapp.storage.TokenManager
 import kotlinx.coroutines.launch
 
 class LoginActivity : AppCompatActivity() {
